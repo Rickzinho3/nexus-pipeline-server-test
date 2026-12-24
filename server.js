@@ -4,7 +4,7 @@ const PORT = process.env.PORT || 3000;
 
 const server = createServer((req, res) => {
   res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });
-  res.end("App de teste - Versão 5");
+  res.end("App de teste - Versão 6");
 });
 
 server.listen(PORT, () => {
