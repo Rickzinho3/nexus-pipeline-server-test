@@ -8,5 +8,5 @@ const server = createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-    console.log(`[SERVER] Server listening on port ${PORT}`);
+    console.log(`Server listening on port ${PORT}`);
 })
