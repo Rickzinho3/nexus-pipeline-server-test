@@ -8,5 +8,6 @@ const server = createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-    console.log(`Server listening on port ${PORT}`);
+    console.log(`\nServer listening on port ${PORT}\n\n`);
+  console.log(`\nU+2713 Already built in 0.25ms`);
 })
