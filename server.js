@@ -14,5 +14,8 @@ server.listen(PORT, () => {
 })
 
 const heartbeat = () => {
-  console.log(`✓ Heartbeat at ${new Date().toISOString()}`);
+  console.log(`✓ Heartbeat at ${new Date().toLocaleString("pt-BR", {
+    day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit"
+  })}`
+);
 }
