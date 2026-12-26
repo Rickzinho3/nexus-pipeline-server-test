@@ -10,4 +10,9 @@ const server = createServer((req, res) => {
 server.listen(PORT, () => {
   console.log(`Server listening on port ${PORT}`);
   console.log(`✓ Already built in 0.25ms`);
+  setInterval(heartbeat, 5000);
 })
+
+const heartbeat = () => {
+  console.log(`✓ Heartbeat at ${new Date().toISOString()}`);
+}
