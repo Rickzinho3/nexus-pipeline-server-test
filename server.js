@@ -10,12 +10,12 @@ const server = createServer((req, res) => {
 server.listen(PORT, () => {
   console.log(`Server listening on port ${PORT}`);
   console.log(`✓ Already built in ${Date.now() - init}ms`);
-  setInterval(heartbeat, 10000);
+  // setInterval(heartbeat, 10000);
 })
 
-const heartbeat = () => {
-  console.log(`✓ Heartbeat at ${new Date().toLocaleString("pt-BR", {
-    day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit"
-  })}`
-);
-}
+// const heartbeat = () => {
+//   console.log(`✓ Heartbeat at ${new Date().toLocaleString("pt-BR", {
+//     day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit"
+//   })}`
+// );
+// }
