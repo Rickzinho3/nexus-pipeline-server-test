@@ -5,7 +5,7 @@ const init = Date.now();
 
 const server = createServer((req, res) => {
   res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });
-  res.end("App de teste - Versão 69");
+  res.end("App de teste - Versão 70");
 });
 
 server.listen(PORT, () => {
